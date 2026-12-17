@@ -1,5 +1,7 @@
 # Lake 改良路線圖（ccc-lean/lean4 fork，`lake-plus` 分支）
 
+> **已移到 [ccc-lean/nlake](https://github.com/ccc-lean/nlake)。** lake-plus 自 v0.15 起獨立為 nlake，這個分支不再更新。
+
 **使用說明見 [README.md](README.md)。**
 
 目標：讓 Lean 的套件管理像 Cargo、uv 一樣好用：依賴只下載一次、能離線、更新不會弄壞專案、清理容易，並搭配 [rupm](https://github.com/ccc-claude-opus/rupm) 的索引做到像 `cargo publish` 的發佈流程。

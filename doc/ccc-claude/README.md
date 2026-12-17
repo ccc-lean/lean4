@@ -1,5 +1,7 @@
 # lake-plus 使用說明
 
+> **已移到 [ccc-lean/nlake](https://github.com/ccc-lean/nlake)。** lake-plus 自 v0.15 起獨立為 nlake，這個分支不再更新。
+
 lake-plus 是 Lean 4 的建置工具 Lake 的改良版，以 Lean v4.37.0 為基礎（分支 [`lake-plus`](https://github.com/ccc-lean/lean4/tree/lake-plus)）。它與官方 Lake 相容：同樣的 `lakefile.lean`／`lakefile.toml`、同樣的 `lake-manifest.json`，官方 Lake 的專案不用改就能用。不同的是：
 
 - **依賴寫版本範圍**（像 cargo）：`version = "^4.37"`，由套件索引挑出合適的版本並一起求解。
